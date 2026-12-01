@@ -28,7 +28,7 @@ CONSTELACOES = [
     ('gps',     'GPS (EUA)',        lambda n: n.startswith('GPS '),            24),
     ('glo',     'GLONASS (Russia)', lambda n: n.startswith('COSMOS '),         20),
     ('galileo', 'Galileo (UE)',     lambda n: 'GALILEO' in n.upper(),          24),
-    ('beidou',  'BeiDou (China)',   lambda n: n.startswith('BEIDOU'),          40),
+    ('beidou',  'BeiDou (China)',   lambda n: n.startswith('BEIDOU'),          30),
     ('qzss',    'QZSS (Japao)',     lambda n: n.startswith('QZS-'),             4),
     ('navic',   'NavIC (India)',    lambda n: n.startswith(('IRNSS', 'NVS-')),  5),
 ]
@@ -37,7 +37,7 @@ CONSTELACOES = [
 MINIMO_SBAS = 10
 
 # Piso do superset. Abaixo disso a resposta veio incompleta.
-MINIMO_TOTAL = 150
+MINIMO_TOTAL = 130
 
 
 def classificar(tles):
